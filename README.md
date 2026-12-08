@@ -17,12 +17,12 @@
       <h3>Tech Stack</h3>
       <p>
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,java,androidstudio,php,laravel,python,flask,js,nodejs,html,css,git,github&perline=7&theme=dark">
-          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,java,androidstudio,php,laravel,python,flask,js,nodejs,html,css,git,github&perline=7&theme=light">
-          <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,php,laravel,python,flask,js,nodejs,html,css,git,github&perline=7&theme=light" alt="Tech Stack: Kotlin, Java, Android Studio, PHP, Laravel, Python, Flask, JavaScript, Node.js, HTML, CSS, Git, GitHub">
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Cjava%2Candroidstudio%2Cphp%2Claravel%2Cpython%2Cflask%2Cjs%2Cnodejs%2Chtml%2Ccss%2Cmysql%2Cpostgres%2Csupabase%2Cfigma%2Cae%2Cpr%2Cps%2Cgit%2Cgithub&perline=7&theme=dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Cjava%2Candroidstudio%2Cphp%2Claravel%2Cpython%2Cflask%2Cjs%2Cnodejs%2Chtml%2Ccss%2Cmysql%2Cpostgres%2Csupabase%2Cfigma%2Cae%2Cpr%2Cps%2Cgit%2Cgithub&perline=7&theme=light">
+          <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,php,laravel,python,flask,js,nodejs,html,css,mysql,postgres,supabase,figma,ae,pr,ps,git,github&perline=7&theme=light" alt="Tech Stack: Kotlin, Java, Android Studio, PHP, Laravel, Python, Flask, JavaScript, Node.js, HTML, CSS, SQL, Supabase, Figma, After Effects, Premiere Pro, Photoshop, Git, GitHub">
         </picture>
       </p>
-      <sub>Kotlin · Java · Jetpack Compose · PHP · Laravel · Python · Flask · JavaScript · Node.js · HTML · CSS · Git</sub>
+      <sub>Kotlin · Java · Jetpack Compose · PHP · Laravel · Python · Flask · JavaScript · Node.js · HTML · CSS · SQL · Supabase · ChromaDB · Figma · After Effects · Premiere Pro · Photoshop · Git</sub>
       <h3>Links</h3>
       <p>
         <a href="https://rizwanworks.carrd.co/">Portfolio (rizwanworks.carrd.co)</a><br>

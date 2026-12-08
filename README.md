@@ -25,7 +25,7 @@
       <sub>Kotlin · Java · Jetpack Compose · PHP · Laravel · Python · Flask · JavaScript · Node.js · HTML · CSS · SQL · Supabase · ChromaDB · Figma · After Effects · Premiere Pro · Photoshop · Git</sub>
       <h3>Links</h3>
       <p>
-        <a href="https://rizwanworks.carrd.co/">Portfolio (rizwanworks.carrd.co)</a><br>
+        <a href="https://rizwanworks.site/">Portfolio (rizwanworks.site)</a><br>
         <a href="https://github.com/rizwanhamka">GitHub (@rizwanhamka)</a>
       </p>
     </td>

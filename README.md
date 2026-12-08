@@ -11,8 +11,8 @@
     <td width="60%" valign="top">
       <h3>About</h3>
       <p>
-        Software Engineering student at <strong>Universitas Gadjah Mada</strong>.<br>
-        Building Android apps in Kotlin and Java, web backends with Laravel, Node.js, and Flask, and automation scripts in Python.
+        Software Engineering student at <strong>Universitas Gadjah Mada</strong> working across mobile, backend, and interface design.<br><br>
+        I build Android apps in Kotlin and Jetpack Compose, backend APIs with Laravel, Node.js, Flask, and Supabase, and Python pipelines for automation and data. Outside code, I design interfaces in Figma and produce motion and video edits in After Effects and Premiere Pro.
       </p>
       <h3>Tech Stack</h3>
       <p>

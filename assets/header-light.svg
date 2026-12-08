@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <rect width="1200" height="240" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Subtle architectural grid lines -->
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#F4F4F5" stroke-width="1"/>
+  <line x1="880" y1="0" x2="880" y2="240" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Top bar metadata -->
+  <circle cx="48" cy="32" r="4" fill="#2563EB"/>
+  <text x="64" y="36" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.06em">RIZWANHAMKA / PROFILE</text>
+  <text x="1152" y="36" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">UGM · ID</text>
+
+  <!-- Main identity -->
+  <text x="48" y="132" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.03em">Rizwan Hamka</text>
+  <text x="48" y="168" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Software Engineering, Universitas Gadjah Mada</text>
+
+  <!-- Footer strip inside card -->
+  <text x="48" y="208" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Android (Kotlin)  ·  Web &amp; API (Laravel, Node.js, Flask)  ·  Automation (Python)</text>
+
+  <!-- Right column: structured index -->
+  <text x="912" y="108" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.08em">FOCUS</text>
+  <text x="912" y="132" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="500">Mobile &amp; Backend Systems</text>
+
+  <text x="912" y="172" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.08em">PORTFOLIO</text>
+  <text x="912" y="196" fill="#2563EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">rizwanworks.carrd.co</text>
+</svg>

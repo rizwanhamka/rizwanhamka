@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="Rizwan Hamka - Software Engineering at Universitas Gadjah Mada" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/rizwanhamka/rizwanhamka/raw/main/assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/rizwanhamka/rizwanhamka/raw/main/assets/header-light.svg">
+  <img src="https://github.com/rizwanhamka/rizwanhamka/raw/main/assets/header-light.svg" alt="Rizwan Hamka - Software Engineering at Universitas Gadjah Mada" width="100%">
 </picture>
 
 Software Engineering student at Universitas Gadjah Mada. I build Android applications in Kotlin, web backends with Laravel, Node.js, and Flask, and data automation scripts in Python.

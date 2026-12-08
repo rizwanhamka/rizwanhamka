@@ -4,27 +4,34 @@
   <img src="https://github.com/rizwanhamka/rizwanhamka/raw/main/assets/header-light.svg" alt="Rizwan Hamka - Software Engineering at Universitas Gadjah Mada" width="100%">
 </picture>
 
-Software Engineering student at Universitas Gadjah Mada. I build Android applications in Kotlin, web backends with Laravel, Node.js, and Flask, and data automation scripts in Python.
+<br>
 
-## Selected work
-
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| [InfoGEMPAIndonesia](https://github.com/rizwanhamka/InfoGEMPAIndonesia) | Python | Fetches BMKG earthquake data, logs updates to Google Sheets, generates map visuals, and posts to [@infogempaid](https://www.instagram.com/infogempaid/). |
-| [Kelompok2_SatuSehat](https://github.com/rizwanhamka/Kelompok2_SatuSehat) | Python, Flask | Backend API simulating integration with the SATU SEHAT Sandbox using the FHIR R4 standard. |
-| [PhisingDetectorModel](https://github.com/rizwanhamka/PhisingDetectorModel) | Python | Phishing detection model built in Python. |
-| [UAS_PPPB_MatoliulHudaApp](https://github.com/rizwanhamka/UAS_PPPB_MatoliulHudaApp) | Kotlin | Android client application paired with the [Matoliul Huda backend](https://github.com/rizwanhamka/PPPB-MATOLIULHUDA-BE). |
-| [PAD-Compro](https://github.com/rizwanhamka/PAD-Compro) | Laravel, Blade | Company profile web application built with PHP and Laravel. |
-
-## Technical stack
-
-| Area | Tools |
-| :--- | :--- |
-| Mobile | Kotlin, Jetpack Compose, Android SDK |
-| Backend & Web | PHP, Laravel, JavaScript, Node.js, Python, Flask, HTML, CSS |
-| Data & Automation | Python, Google Sheets automation, ML modeling |
-
-## Links
-
-- Portfolio: [rizwanworks.carrd.co](https://rizwanworks.carrd.co/)
-- GitHub: [github.com/rizwanhamka](https://github.com/rizwanhamka)
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h3>About</h3>
+      <p>
+        Software Engineering student at <strong>Universitas Gadjah Mada</strong>.<br>
+        Building Android apps in Kotlin, web backends with Laravel, Node.js, and Flask, and automation scripts in Python.
+      </p>
+      <h3>Stack</h3>
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin,laravel,php,js,nodejs,python,flask,html,css,git&perline=5&theme=dark">
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin,laravel,php,js,nodejs,python,flask,html,css,git&perline=5&theme=light">
+          <img src="https://skillicons.dev/icons?i=kotlin,laravel,php,js,nodejs,python,flask,html,css,git&perline=5&theme=light" alt="Tech Stack: Kotlin, Laravel, PHP, JavaScript, Node.js, Python, Flask, HTML, CSS, Git">
+        </picture>
+      </p>
+      <h3>Links</h3>
+      <p>
+        <a href="https://rizwanworks.carrd.co/">Portfolio (rizwanworks.carrd.co)</a><br>
+        <a href="https://github.com/rizwanhamka">GitHub (@rizwanhamka)</a>
+      </p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://github.com/rizwanhamka/rizwanhamka/raw/main/output/bonsai-growth.gif" width="300" alt="Git Bonsai grown from commit history">
+      <br>
+      <sub>Grown daily from commit history via <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
+    </td>
+  </tr>
+</table>
